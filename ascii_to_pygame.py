@@ -17,22 +17,23 @@ os.environ["SDL_AUDIODRIVER"] = "dummy"
 
 STUDENT_ACTS = [
     # --------------------------------------------------------------------------
-    # ACT I: COASTAL LANDFALL (Sphacteria Island, 425 BCE)
+    # ACT I: COASTAL LANDFALL (Wakayama, 1705CE)
     # --------------------------------------------------------------------------
     {
         "act_num": 1,
-        "title": "Act I: Coastal Landfall",
+        "title": "Act I: Wakayama",
         "intro": [
-            "Midnight along the rocky shoreline of Sphacteria.",
-            "You are Kassandra, an Athenian runner dispatched by General Demosthenes.",
-            "Spartan sentries (*) patrol the coastline with bronze shields and spears.",
+            "A bright summer day in Wakayama.",
+            "You are Shirouzaemon, an Japanese merchant sent to recover your family records from Edo "
+            ".",
+            "Japanese sentries (*) patrol the coastline with Katanas.",
             "MISSION: Sneak through brush (~) or strike sentries (press F to attack),",
-            "secure the Shore Defense Map ($), and reach the gateway pass (E)!"
+            "secure the Wakayama Family records ($), and reach the gateway pass (E)!"
         ],
         "outro": [
-            "SHORE DEFENSES SECURED!",
-            "You retrieved the Spartan tactical map without raising an alarm.",
-            "Ascend the steep mountain paths toward the fortress redoubt..."
+            "Records SECURED!",
+            "You retrieved the Tanaka family records without raising an alarm.",
+            "Ascend the steep mountain paths toward Kyoto..."
         ],
         "map": """
 #####################################################################################
@@ -49,21 +50,21 @@ STUDENT_ACTS = [
     },
 
     # --------------------------------------------------------------------------
-    # ACT II: THE TEMPLE REDOUBT (Mountain Stronghold)
+    # ACT II: Kyoto (Mountain Stronghold)
     # --------------------------------------------------------------------------
     {
         "act_num": 2,
-        "title": "Act II: Temple Redoubt",
+        "title": "Act II: Kyoto Hills",
         "intro": [
-            "The Mountain Acropolis — A fortified Spartan bastion.",
-            "Hoplite sentries maintain strict patrol vigilance across the ruined temple.",
+            "Kyoto — A fortified Japanese capital.",
+            "Hoplite sentries maintain strict patrol vigilance across the city.",
             "MISSION: Scale the colonnades, strike or bypass sentries, recover the",
-            "Spartan Scytale rod ($), and descend to the harbor (E)!"
+            "Nama Yatuhashi recipe($), and descend to the harbor (E)!"
         ],
         "outro": [
             "SCYTALE SECURED!",
-            "You slipped past the guard line and secured the encoded wooden rod.",
-            "Hurry to the harbor docks before the Spartan fleet cuts off your escape!"
+            "You slipped past the guard line and secured the nama yatuhashi recipe.",
+            "Hurry to the harbor docks before the Tokugawa fleet cuts off your escape!"
         ],
         "map": """
 ###############################################################################################
@@ -81,22 +82,22 @@ STUDENT_ACTS = [
     },
 
     # --------------------------------------------------------------------------
-    # ACT III: THE HARBOR EXTRACTION (Bay of Pylos)
+    # ACT III: Edo (Bay of Pylos)
     # --------------------------------------------------------------------------
     {
         "act_num": 3,
-        "title": "Act III: Harbor Extraction",
+        "title": "Act III: Edo Chaos",
         "intro": [
-            "Bay of Pylos — Dawn approaches over the Aegean Sea.",
-            "The Spartan garrison is on high alert searching for the infiltrator.",
-            "MISSION: Navigate the seawall, ignite the Signal Torch ($),",
-            "and board the waiting Athenian trireme flagship (E)!"
+            "Bay of Edo— Dawn approaches over the Pacific Ocean.",
+            "The Tokugawa garrison is on high alert searching for the infiltrator.",
+            "MISSION: Navigate the seawall, and steal rice ($),",
+            "and board the waiting dutch Trade ship (E)!"
         ],
         "outro": [
-            "CAMPAIGN COMPLETE! ATHENS PREVAILS!",
-            "You boarded the trireme under covering archer fire with the cipher intact.",
-            "HISTORICAL RECORD: The Athenian triumph at Sphacteria in 425 BCE shocked the",
-            "Greek world, proving intelligence and stealth could outmaneuver brute force."
+            "CAMPAIGN COMPLETE! YOU PREVAIL!",
+            "You boarded the ship under covering archer fire with the cipher intact.",
+            "HISTORICAL RECORD: The Japanese triumph at Sphacteria in 1708 CE shocked the",
+            "Asian world, proving intelligence and stealth could outmaneuver brute force."
         ],
         "map": """
 ##############################################################################################################
